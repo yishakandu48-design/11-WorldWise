@@ -11,7 +11,6 @@ function App() {
       <h1>Hello Router</h1>
       <Routes>
         <Route path="/" element={<HomePage />}></Route>
-
         <Route path="Login" element={<Login />}></Route>
         <Route path="product" element={<Product />}></Route>
         <Route path="Pricing" element={<Pricing />}></Route>
